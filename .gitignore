@@ -1,0 +1,29 @@
+# Compilados do Java
+*.class
+*.log
+*.ctxt
+hs_err_pid*
+
+# Diretórios de build
+/target/
+/out/
+/build/
+
+# IntelliJ IDEA
+.idea/
+/*.iml
+*.iws
+*.ipr
+
+# Maven
+.mvn/timing.properties
+!/.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Configurações locais
+*.env
+*.properties.local
